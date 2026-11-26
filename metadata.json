@@ -1,0 +1,6 @@
+{
+  "name": "B-Mart — Bharat Wholesale Mart",
+  "description": "B2B wholesale procurement, size/variant inventory, GST billing, delivery fulfilment, and admin control platform for approved Footwear & Cycle Dealers and Retailers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
